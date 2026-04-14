@@ -1,0 +1,11 @@
+﻿sensor_or_block,importance,rank,location_en,location_zh
+B42DA3,0.18921281159458472,1,Pelvis,骨盆（腰部）
+B42DA2,0.16296373769304057,2,Right femur (thigh),右大腿（股骨侧 IMU）
+B42D4D,0.1470236760144275,3,Left femur (thigh),左大腿（股骨侧 IMU）
+B42D48,0.13013283135624926,4,Right foot,右脚
+B42D51,0.12903464598596612,5,Left foot (raw B42D4E→B42D51 for subjects 01/02),左脚（被试01/02 原始列为 B42D4E，已统一为 B42D51）
+B42DAE,0.11657109915778618,6,Right tibia (shank),右小腿（胫骨侧 IMU）
+B42D53,0.10963490784328757,7,Left tibia (shank),左小腿（胫骨侧 IMU）
+gait_block,0.00875506900582856,8,"Gait-cycle statistics (peak timing, cadence, etc.)",步态块：步态周期/步频/步数代理等（由代表传感器模长估计）
+phase_block,0.004478851060780285,9,Inter-sensor phase (cross-correlation lag between two sensors),相位块：两传感器加速度模长互相关峰值时滞等
+agg_block,0.002192370288049221,10,Sample-level aggregates over all accelerometer channels,聚合块：全通道绝对值均值/标准差/RMS 等标量

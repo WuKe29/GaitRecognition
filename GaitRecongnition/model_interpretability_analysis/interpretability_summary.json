@@ -1,0 +1,40 @@
+{
+  "generated_at": "2026-04-12T02:34:45",
+  "model": "RandomForestClassifier",
+  "params": {
+    "n_estimators": 300,
+    "random_state": 42,
+    "n_jobs": -1
+  },
+  "split_seeds": [
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51
+  ],
+  "n_features": 48,
+  "validation_eval_rows_per_run": [
+    584,
+    584,
+    584,
+    584,
+    584,
+    584,
+    584,
+    584,
+    584,
+    584
+  ],
+  "permutation_importance_csv": "C:\\Users\\Polaris\\Desktop\\cds529-4.12\\model_interpretability_analysis\\permutation_importance_validation.csv",
+  "shap_note": "SHAP mean |value| averaged over split repeats.",
+  "shap_output_files": [
+    "shap_mean_abs_values.csv",
+    "shap_mean_abs_bar_top25.png"
+  ]
+}

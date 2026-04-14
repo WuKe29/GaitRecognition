@@ -1,0 +1,36 @@
+{
+  "generated_at": "2026-04-12T02:28:15",
+  "feature_csv": "C:\\Users\\Polaris\\Desktop\\cds529-4.12\\parameter\\imu_features_all.csv",
+  "n_features": 520,
+  "split_repeats": 10,
+  "split_seeds": [
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51
+  ],
+  "importance_note": "importance column = mean of RF.feature_importances_ over split repeats",
+  "train_accuracy_mean": 1.0,
+  "train_accuracy_std": 0.0,
+  "validation_accuracy_mean": 0.9953767123287671,
+  "validation_accuracy_std": 0.0027663517844869175,
+  "random_forest_params": {
+    "n_estimators": 300,
+    "random_state": 42,
+    "n_jobs": -1
+  },
+  "split": "per_subject_80_20 (same as modelcompare)",
+  "imu_id_note": "Raw CSV may list left-foot IMU as B42D4E for subjects 01/02; extraction maps all to B42D51 — no B42D4E_* columns in feature table.",
+  "outputs": {
+    "feature_importances_full_csv": "C:\\Users\\Polaris\\Desktop\\cds529-4.12\\sensor_importance_analysis\\feature_importances_full.csv",
+    "sensor_importance_ranking_csv": "C:\\Users\\Polaris\\Desktop\\cds529-4.12\\sensor_importance_analysis\\sensor_importance_ranking.csv",
+    "sensor_importance_ranking_with_zh_csv": "C:\\Users\\Polaris\\Desktop\\cds529-4.12\\sensor_importance_analysis\\sensor_importance_ranking_with_zh.csv",
+    "sensor_importance_bar_png": "C:\\Users\\Polaris\\Desktop\\cds529-4.12\\sensor_importance_analysis\\sensor_importance_bar.png"
+  }
+}

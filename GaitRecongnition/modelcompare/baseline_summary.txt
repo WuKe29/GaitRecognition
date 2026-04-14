@@ -1,0 +1,21 @@
+生成时间: 2026-04-12T06:17:45
+特征文件: C:\Users\Polaris\Desktop\cds529-4.12\parameter\imu_features_all.csv
+划分重复: 10 次, seeds=[42, 43, 44, 45, 46, 47, 48, 49, 50, 51]
+
+各实验验证集指标（accuracy_mean / f1_macro_mean，前 3 模型）:
+  [all_speeds] n_val=584
+    random_forest: acc=0.9950±0.0029 f1_macro=0.9950±0.0029
+    linear_svc: acc=0.9938±0.0037 f1_macro=0.9938±0.0037
+    extra_trees: acc=0.9930±0.0027 f1_macro=0.9930±0.0027
+  [speed_comf] n_val=194
+    linear_svc: acc=0.9933±0.0046 f1_macro=0.9928±0.0051
+    random_forest: acc=0.9933±0.0061 f1_macro=0.9932±0.0063
+    extra_trees: acc=0.9933±0.0077 f1_macro=0.9932±0.0077
+  [speed_fast] n_val=192
+    extra_trees: acc=0.9979±0.0035 f1_macro=0.9979±0.0034
+    random_forest: acc=0.9974±0.0053 f1_macro=0.9974±0.0053
+    logistic_l2: acc=0.9969±0.0042 f1_macro=0.9968±0.0042
+  [speed_slow] n_val=195
+    extra_trees: acc=0.9954±0.0048 f1_macro=0.9954±0.0049
+    random_forest: acc=0.9944±0.0048 f1_macro=0.9943±0.0049
+    logistic_l2: acc=0.9938±0.0038 f1_macro=0.9938±0.0038

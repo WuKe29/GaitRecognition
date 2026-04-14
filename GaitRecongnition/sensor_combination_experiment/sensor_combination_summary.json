@@ -1,0 +1,101 @@
+{
+  "generated_at": "2026-04-12T02:17:10",
+  "feature_csv": "C:\\Users\\Polaris\\Desktop\\cds529-4.12\\parameter\\imu_features_all.csv",
+  "imu_only_feature_pool_size": 504,
+  "excluded_blocks": "gait__, phase__, agg__ (and non-acc columns)",
+  "split": "per_subject_80_20",
+  "split_repeats": 10,
+  "split_seeds": [
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51
+  ],
+  "note": "Metrics are mean/std over the above seeds; RF tree RNG fixed at 42.",
+  "random_forest": {
+    "n_estimators": 300,
+    "random_state": 42,
+    "n_jobs": -1
+  },
+  "n_combinations_evaluated": 127,
+  "best_by_mean_accuracy": {
+    "sensors": "B42DA3+B42DA2+B42DAE+B42D53+B42D48+B42D51",
+    "n_sensors": 6,
+    "n_features": 432,
+    "val_accuracy_mean": 0.9952054794520547,
+    "val_accuracy_std": 0.0025165990508046574,
+    "val_f1_macro_mean": 0.9951513694788441,
+    "val_f1_macro_std": 0.002551952549456386,
+    "val_f1_weighted_mean": 0.9951987165218256,
+    "val_f1_weighted_std": 0.002517582817413991,
+    "rank": 1
+  },
+  "top5_mean": [
+    {
+      "sensors": "B42DA3+B42DA2+B42DAE+B42D53+B42D48+B42D51",
+      "n_sensors": 6,
+      "n_features": 432,
+      "val_accuracy_mean": 0.9952054794520547,
+      "val_accuracy_std": 0.0025165990508046574,
+      "val_f1_macro_mean": 0.9951513694788441,
+      "val_f1_macro_std": 0.002551952549456386,
+      "val_f1_weighted_mean": 0.9951987165218256,
+      "val_f1_weighted_std": 0.002517582817413991,
+      "rank": 1
+    },
+    {
+      "sensors": "B42DA3+B42D48+B42D51",
+      "n_sensors": 3,
+      "n_features": 216,
+      "val_accuracy_mean": 0.9950342465753425,
+      "val_accuracy_std": 0.0022260273972602895,
+      "val_f1_macro_mean": 0.9950426309176509,
+      "val_f1_macro_std": 0.002221647084505448,
+      "val_f1_weighted_mean": 0.9950237877404756,
+      "val_f1_weighted_std": 0.0022240456298091454,
+      "rank": 2
+    },
+    {
+      "sensors": "B42DA3+B42DA2+B42D48+B42D51",
+      "n_sensors": 4,
+      "n_features": 288,
+      "val_accuracy_mean": 0.9950342465753425,
+      "val_accuracy_std": 0.0017877237172792286,
+      "val_f1_macro_mean": 0.9950242096037497,
+      "val_f1_macro_std": 0.0018021255556819158,
+      "val_f1_weighted_mean": 0.9950254383398549,
+      "val_f1_weighted_std": 0.0017978187690257746,
+      "rank": 3
+    },
+    {
+      "sensors": "B42DA3+B42DA2+B42D53+B42D48+B42D51",
+      "n_sensors": 5,
+      "n_features": 360,
+      "val_accuracy_mean": 0.9950342465753425,
+      "val_accuracy_std": 0.0016154077280918994,
+      "val_f1_macro_mean": 0.9949880763701298,
+      "val_f1_macro_std": 0.001631098291723813,
+      "val_f1_weighted_mean": 0.9950356145244472,
+      "val_f1_weighted_std": 0.001617561935757587,
+      "rank": 4
+    },
+    {
+      "sensors": "B42DA3+B42DA2+B42D4D+B42DAE+B42D53+B42D51",
+      "n_sensors": 6,
+      "n_features": 432,
+      "val_accuracy_mean": 0.9950342465753425,
+      "val_accuracy_std": 0.003628359606235806,
+      "val_f1_macro_mean": 0.9949847276100746,
+      "val_f1_macro_std": 0.0036973174789436698,
+      "val_f1_weighted_mean": 0.9950172336211646,
+      "val_f1_weighted_std": 0.0036490571064129278,
+      "rank": 5
+    }
+  ]
+}
